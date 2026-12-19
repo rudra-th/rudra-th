@@ -4,13 +4,13 @@
 
 **Rudra Thorat** — local-first apps and small tools for the open web.
 
-[The index](https://rudra-th.github.io/) · [All 22 projects](https://rudra-th.github.io/#index) · [Email](mailto:thoratvrudra@gmail.com)
+[The index](https://rudra-th.github.io/) · [All 14 projects](https://rudra-th.github.io/#index) · [Email](mailto:thoratvrudra@gmail.com)
 
 </div>
 
 ---
 
-I build small, focused tools for the devices I actually use: a Windows and Android file sender, study timers that survive a refresh, JEE practice, privacy checks and browser experiments. Most start as something I wanted for myself. Most work without an account; several work offline. 14 projects are public on GitHub; a few more are private for now.
+I build small, focused tools for the devices I actually use: a Windows and Android file sender, study timers that survive a refresh, JEE practice, privacy checks and browser experiments. Most start as something I wanted for myself. Most work without an account; several work offline. All 14 projects are open source on GitHub.
 
 ### Selected work
 
@@ -27,15 +27,15 @@ I build small, focused tools for the devices I actually use: a Windows and Andro
 
 **Study & focus** — [JEE Vertex](https://jeevertex.netlify.app/) · [JEE Focus Guard](https://github.com/rudra-th/JEE-Focus-Guard) · [Fluxxweb](https://fluxxweb.surge.sh/) · [Still](https://stillapp.surge.sh/) · [KeyTap](https://speedtaps.surge.sh/)
 
-**Transfer & privacy** — [AirFlux](https://airflux.surge.sh/) · [EncodeIt](https://encodeit.surge.sh/)
+**Transfer & privacy** — [EncodeIt](https://encodeit.surge.sh/)
 
-**Media & tools** — [StreamVault](https://streambank.surge.sh/) · [MusicVault](https://musicdl.netlify.app/) · [Work Bench](https://workbench-tools.surge.sh/) · [Gandhify](https://gandhify.surge.sh/)
+**Media & tools** — [Gandhify](https://gandhify.surge.sh/)
 
-**Play & experiments** — [Ombra](https://github.com/rudra-th/Ombra) · Brain Rot Tracker (private for now) · [Love Calculator](https://lovecalc.tiiny.io/) · ai-trader (private for now) · car-game (private for now)
+**Play & experiments** — [Ombra](https://github.com/rudra-th/Ombra)
 
 ### Toolbox
 
-Rust, TypeScript, JavaScript, Kotlin, Python, HTML & CSS · Tauri, React, Jetpack Compose · PWAs, Web Workers, WebRTC, Chrome MV3.
+Rust, TypeScript, JavaScript, HTML & CSS · Tauri, React · PWAs, Web Workers, Chrome MV3.
 
 ---
 
