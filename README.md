@@ -17,9 +17,9 @@ I build small, focused tools for the devices I actually use: a Windows and Andro
 |  | Project | What it is | Stack |
 |:--:|---|---|---|
 | 01 | **[Flit](https://rudra-th.github.io/Flit/)** · [source](https://github.com/rudra-th/Flit) | Send files, folders and text between Windows, Android and the CLI over your local network. No account, no cloud, no cable. | Rust · Tauri · Android |
-| 02 | **[Lockin](https://lockin.surge.sh/)** · [source](https://github.com/rudra-th/Lockin) | A study clock with recurring blocks, alarms, a wake-locked Study Mode, an honest slip log and a Chrome blocker. | JavaScript · PWA |
+| 02 | **[Lockin](https://rudra-th.github.io/Lockin/)** · [source](https://github.com/rudra-th/Lockin) | A study clock with recurring blocks, alarms, a wake-locked Study Mode, an honest slip log and a Chrome blocker. | JavaScript · PWA |
 | 03 | **[JEE Arena](https://fluxjee.vercel.app/)** · [source](https://github.com/rudra-th/Flux-Jee) | JEE mocks in the real NTA interface — +4/−1 marking, locked sections, chapter drills and 14,800+ PYQs. | TypeScript · React |
-| 04 | **[QR Code It](https://qrcodeit.surge.sh/)** · [source](https://github.com/rudra-th/qr-generator) | Offline QR scanner and generator — Wi-Fi, vCard, email and SMS — as a web app, signed APK and Chrome extension. | JavaScript · Android |
+| 04 | **[QR Code It](https://rudra-th.github.io/qr-generator/)** · [source](https://github.com/rudra-th/qr-generator) | Offline QR scanner and generator — Wi-Fi, vCard, email and SMS — as a web app, signed APK and Chrome extension. | JavaScript · Android |
 | 05 | **[WhatTheySee](https://whattheysee.surge.sh/)** · [source](https://github.com/rudra-th/WhatTheySee) | See the device, display and network signals any web page can collect, with an exposure score and six fixes. | JavaScript · Privacy |
 | 06 | **[Cadence](https://cadenceapp.surge.sh/)** · [source](https://github.com/rudra-th/Cadence) | An offline-first day planner: paint a 24-hour grid, then let the clock clear everything except the current block. | JavaScript · PWA |
 
