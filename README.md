@@ -10,7 +10,7 @@
 
 ---
 
-I build small, focused tools for the devices I actually use: a Windows and Android file sender, study timers that survive a refresh, JEE practice, privacy checks and browser experiments. Most start as something I wanted for myself. Most work without an account; several work offline.
+I build small, focused tools for the devices I actually use: a Windows and Android file sender, study timers that survive a refresh, JEE practice, privacy checks and browser experiments. Most start as something I wanted for myself. Most work without an account; several work offline. 14 projects are public on GitHub; a few more are private for now.
 
 ### Selected work
 
@@ -31,7 +31,7 @@ I build small, focused tools for the devices I actually use: a Windows and Andro
 
 **Media & tools** — [StreamVault](https://streambank.surge.sh/) · [MusicVault](https://musicdl.netlify.app/) · [Work Bench](https://workbench-tools.surge.sh/) · [Gandhify](https://gandhify.surge.sh/)
 
-**Play & experiments** — [Ombra](https://github.com/rudra-th/Ombra) · [Brain Rot Tracker](https://github.com/rudra-th/brain-rot-tracker) · [Love Calculator](https://lovecalc.tiiny.io/) · [ai-trader](https://github.com/rudra-th/ai-trader) · [car-game](https://github.com/rudra-th/car-game)
+**Play & experiments** — [Ombra](https://github.com/rudra-th/Ombra) · Brain Rot Tracker (private for now) · [Love Calculator](https://lovecalc.tiiny.io/) · ai-trader (private for now) · car-game (private for now)
 
 ### Toolbox
 
